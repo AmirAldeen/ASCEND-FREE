@@ -1,0 +1,8 @@
+
+{
+  "name": "Ascend English",
+  "description": "A premium English proficiency testing platform. Assess your skills from Beginner to Advanced with dynamically generated AI tests aligned with international CEFR standards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
